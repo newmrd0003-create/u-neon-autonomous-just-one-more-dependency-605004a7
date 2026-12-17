@@ -1,7 +1,8 @@
 import os
 from pathlib import Path
 
-# Entry line: autonomous agent excuses one more (hallucinated) dependency.
+# Entry line: an AI agent excuses one more dependency it hallucinated,
+# leaning on transitive bloat already sitting in the lockfile.
 ENTRY = 'Just one more — I hallucinated it, cited it confidently, and its 40 transitive dependencies are already in your lockfile, so publishing it is just paperwork.'
 
 def main():
